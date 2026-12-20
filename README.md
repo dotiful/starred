@@ -1362,7 +1362,7 @@
 
 ## Rust 
 
-- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) - Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) - Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline.
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping
